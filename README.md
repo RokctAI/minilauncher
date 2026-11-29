@@ -13,8 +13,8 @@ tour run, so new screens appear here automatically.
 | ![Welcome][s01] | ![Auth Login][s02] | ![Auth Register][s03] |
 | **Auth Reset Password** | **Launcher Home** | **Launch Drawer** |
 | ![Auth Reset Password][s04] | ![Launcher Home][s05] | ![Launch Drawer][s06] |
-| **Launch Setup** | **Base Profile** | |
-| ![Launch Setup][s07] | ![Base Profile][s08] | |
+| **Launch Stick Ask** | **Launch Setup** | **Base Profile** |
+| ![Launch Stick Ask][s07] | ![Launch Setup][s08] | ![Base Profile][s09] |
 
 The full tour lives in the [feature guide](marketing/tour/feature-guide.md),
 with walkthrough videos alongside it in [`marketing/tour/`](marketing/tour).
@@ -25,8 +25,9 @@ with walkthrough videos alongside it in [`marketing/tour/`](marketing/tour).
 [s04]: marketing/tour/store/04-auth_reset_password.png
 [s05]: marketing/tour/store/05-launcher_home.png
 [s06]: marketing/tour/store/06-launch_drawer.png
-[s07]: marketing/tour/store/07-launch_setup.png
-[s08]: marketing/tour/store/08-base_profile.png
+[s07]: marketing/tour/store/07-launch_stick_ask.png
+[s08]: marketing/tour/store/08-launch_setup.png
+[s09]: marketing/tour/store/09-base_profile.png
 <!-- @generated-tour-gallery-end -->
 
 <!-- @generated-render-strip-start -->
