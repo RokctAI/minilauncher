@@ -150,7 +150,7 @@ packages:
       path: ".rokct/cache/base"
       relative: true
     source: path
-    version: "1.116.1"
+    version: "1.118.1"
   battery_plus:
     dependency: transitive
     description:
@@ -1344,7 +1344,7 @@ packages:
       path: ".rokct/cache/launch"
       relative: true
     source: path
-    version: "1.36.0"
+    version: "1.39.0"
   leak_tracker:
     dependency: transitive
     description:
