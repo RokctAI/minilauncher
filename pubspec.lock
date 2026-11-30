@@ -150,7 +150,7 @@ packages:
       path: ".rokct/cache/base"
       relative: true
     source: path
-    version: "1.120.1"
+    version: "1.121.0"
   battery_plus:
     dependency: transitive
     description:
@@ -413,6 +413,13 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.15"
+  desktop_sdk:
+    dependency: "direct main"
+    description:
+      path: ".rokct/cache/desktop"
+      relative: true
+    source: path
+    version: "1.2.3"
   dio:
     dependency: transitive
     description:

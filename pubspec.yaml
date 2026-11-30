@@ -50,6 +50,8 @@ dependencies:
     path: .rokct/cache/corporate
   hms_sdk:
     path: .rokct/cache/hms
+  desktop_sdk:
+    path: .rokct/cache/desktop
   flutter:
     sdk: flutter
 
