@@ -25,5 +25,8 @@ class MainActivity : FlutterActivity() {
         // log, contacts and the live call. Without this line Allow, Recents,
         // Contacts and calling all did nothing (Ray, 2026-11-22).
         LauncherPhoneBridge.register(flutterEngine.dartExecutor.binaryMessenger, this)
+        // Unread counts for the dot on each app icon. The listener service
+        // only receives notifications once the user allows it in Settings.
+        NotificationBadgeBridge.register(flutterEngine.dartExecutor.binaryMessenger, this)
     }
 }
