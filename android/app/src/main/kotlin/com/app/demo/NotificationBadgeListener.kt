@@ -1,4 +1,4 @@
-package com.example.minimal_launcher
+package com.app.demo
 
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification
@@ -19,32 +19,54 @@ class NotificationBadgeListener : NotificationListenerService() {
         // Count what is already in the shade, so the dots are right the
         // moment access is granted, not only for notifications that arrive
         // afterwards.
+        unread.clear()
         counts.clear()
-        activeNotifications?.forEach { count(it, +1) }
+        activeNotifications?.forEach { posted(it) }
         NotificationBadgeBridge.publish(counts)
     }
 
     override fun onNotificationPosted(sbn: StatusBarNotification?) {
         super.onNotificationPosted(sbn)
-        sbn?.let { count(it, +1) }
+        sbn?.let { posted(it) }
         NotificationBadgeBridge.publish(counts)
     }
 
     override fun onNotificationRemoved(sbn: StatusBarNotification?) {
         super.onNotificationRemoved(sbn)
-        sbn?.let { count(it, -1) }
+        sbn?.let { removed(it) }
         NotificationBadgeBridge.publish(counts)
     }
 
-    private fun count(sbn: StatusBarNotification, delta: Int) {
-        if (sbn.isOngoing) return
+    /**
+     * Android calls this again each time an app changes a notification that
+     * already shows (a chat with one more message). It is remembered by its
+     * key, so it counts once and its dot goes away with it.
+     */
+    private fun posted(sbn: StatusBarNotification) {
+        if (sbn.isOngoing) return removed(sbn)
         val pkg = sbn.packageName ?: return
-        val next = (counts[pkg] ?: 0) + delta
-        if (next <= 0) counts.remove(pkg) else counts[pkg] = next
+        val keys = unread.getOrPut(pkg) { mutableSetOf() }
+        keys.add(sbn.key)
+        counts[pkg] = keys.size
+    }
+
+    private fun removed(sbn: StatusBarNotification) {
+        val pkg = sbn.packageName ?: return
+        val keys = unread[pkg] ?: return
+        keys.remove(sbn.key)
+        if (keys.isEmpty()) {
+            unread.remove(pkg)
+            counts.remove(pkg)
+        } else {
+            counts[pkg] = keys.size
+        }
     }
 
     companion object {
         /** Unread notification count per package name, read on the main thread. */
         val counts: MutableMap<String, Int> = mutableMapOf()
+
+        /** The keys of the notifications behind [counts], per package name. */
+        private val unread: MutableMap<String, MutableSet<String>> = mutableMapOf()
     }
 }

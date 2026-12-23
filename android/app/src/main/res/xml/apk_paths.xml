@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Update APKs download to the cache dir (base_sdk NewVersionSheet). -->
+<!-- Update APKs: the cache dir (the in-app download, base_sdk NewVersionSheet)
+     and the app's own Download/ folder (Android's DownloadManager, ApkInstallBridge). -->
 <paths>
     <cache-path name="updates" path="." />
+    <external-files-path name="downloads" path="Download/" />
 </paths>
