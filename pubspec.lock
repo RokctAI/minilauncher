@@ -159,7 +159,7 @@ packages:
       path: ".rokct/cache/auth"
       relative: true
     source: path
-    version: "1.32.0"
+    version: "1.33.0"
   auto_route:
     dependency: "direct overridden"
     description:
@@ -1391,7 +1391,7 @@ packages:
       path: ".rokct/cache/launch"
       relative: true
     source: path
-    version: "1.41.3"
+    version: "1.41.4"
   leak_tracker:
     dependency: transitive
     description:
