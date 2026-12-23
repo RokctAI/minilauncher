@@ -13,10 +13,6 @@
       "template": "2b4780c1bfa6ddace629a2fc98cec94ca78be429ba8ca4fc7af56899ee2fd56c",
       "why": "Holds the lines each composed SDK adds (permissions, activities, receivers) and the app's own entries. Also its home-screen and phone entries."
     },
-    "android/app/src/main/kotlin/com/app/demo/MainActivity.kt": {
-      "template": "195cdb56b321937af34325631b43a3e90e0a0ffb513fa3c9ac254b104992f811",
-      "why": "The template and one more name, NotificationBadgeBridge: the dots for unread notifications are this app's own code (agent queue item 735 moves them into launch_sdk)."
-    },
     "android/app/src/main/res/drawable-v21/notification_icon.png": {
       "template": "ae68180e3a6d2c969770454e2d4d7a1018952b011a8a36fbdbbc33d496ce318b",
       "why": "Minilauncher's own logo."
@@ -59,7 +55,7 @@
     },
     "android/app/src/main/res/values/strings.xml": {
       "template": "d4161c550e4a6acefcbda86b5cc8d2701d7cc78dac66b3bca10a5ffd20c37623",
-      "why": "Minilauncher's own app name and the words of its badge switch."
+      "why": "Minilauncher's own app name."
     },
     "android/app/src/main/res/values/styles.xml": {
       "template": "92577b5b03b0092dcf299293386819ae5a63ba605f8dbc2c70954cda9dc12f2e",

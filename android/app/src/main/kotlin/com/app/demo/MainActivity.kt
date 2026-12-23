@@ -145,10 +145,8 @@ class MainActivity: FlutterFragmentActivity() {
          * - OnePressBridge (comms_sdk): the app as the phone's assistant app
          *   (the `rokct.comms_sdk/one_press` channel). Only an app that
          *   switches one press on asks it anything (Ray 2026-12-22).
-         * - NotificationBadgeBridge (this app's own): the dots for unread
-         *   notifications on the app icons.
          */
-        private val OPTIONAL_BRIDGES = listOf("DefaultHomeBridge", "AppChangesBridge", "SticksCallBridge", "SticksNotifyBridge", "LauncherPhoneBridge", "SticksLauncherBridge", "LauncherStickBridge", "NotifyLook", "OnePressBridge", "NotificationBadgeBridge")
+        private val OPTIONAL_BRIDGES = listOf("DefaultHomeBridge", "AppChangesBridge", "SticksCallBridge", "SticksNotifyBridge", "LauncherPhoneBridge", "SticksLauncherBridge", "LauncherStickBridge", "NotifyLook", "OnePressBridge")
 
         /**
          * Bridges registered with `register(FlutterEngine, Activity)`.

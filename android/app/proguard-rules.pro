@@ -35,7 +35,6 @@
 -keep,allowoptimization class **.LauncherStickBridge { public *; }
 -keep,allowoptimization class **.NotifyLook { public *; }
 -keep,allowoptimization class **.OnePressBridge { public *; }
--keep,allowoptimization class **.NotificationBadgeBridge { public *; }
 -keep class **.LauncherInCallService { *; }
 
 # Flutter embedding entry points. The embedding is reached reflectively (the
