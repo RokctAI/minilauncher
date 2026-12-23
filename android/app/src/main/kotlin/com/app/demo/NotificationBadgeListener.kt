@@ -1,4 +1,4 @@
-package com.example.minimal_launcher
+package com.app.demo
 
 import android.service.notification.NotificationListenerService
 import android.service.notification.StatusBarNotification

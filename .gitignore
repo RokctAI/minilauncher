@@ -35,7 +35,11 @@ android/app/release
 # app/build.gradle was dropped for the template on 2026-10-15); tracking
 # none of it keeps the clean-HEAD gate green.
 android/app/build.gradle
-android/app/src/main/kotlin/com/app/demo/
+android/app/src/main/kotlin/com/app/demo/*
+# Except this app's own: the release build keeps only the files in this folder.
+!android/app/src/main/kotlin/com/app/demo/MainActivity.kt
+!android/app/src/main/kotlin/com/app/demo/NotificationBadgeBridge.kt
+!android/app/src/main/kotlin/com/app/demo/NotificationBadgeListener.kt
 *.freezed.dart
 *.g.dart
 *.gr.dart

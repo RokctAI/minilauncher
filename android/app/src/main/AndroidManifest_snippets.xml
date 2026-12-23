@@ -6,8 +6,60 @@
     <intent>
         <action android:name="android.intent.action.MAIN" />
     </intent>
+    <!-- The floating nav's Calculator when this app mounts no /calc of its
+         own (launch_sdk 1.20.0): a fleet app that composes calc_sdk declares
+         this action and scheme on an activity-alias, and the device's own
+         calculator answers the APP_CALCULATOR category. Android 11+ hides
+         both from queryIntentActivities without these entries. -->
+    <intent>
+        <action android:name="rokct.intent.action.CALCULATOR" />
+        <data android:scheme="rokct" />
+    </intent>
+    <intent>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.APP_CALCULATOR" />
+    </intent>
+    <!-- The floating nav's Productivity when this app mounts no /tasks of
+         its own (launch_sdk 1.25.0): a fleet app that composes
+         productivity_sdk (>= 1.8.0) declares this action and scheme on an
+         activity-alias. -->
+    <intent>
+        <action android:name="rokct.intent.action.PRODUCTIVITY" />
+        <data android:scheme="rokct" />
+    </intent>
+    <!-- The launcher's driver and manager modes (launch_sdk 1.27.0): every
+         Rokct driver or manager app declares its mode action on an
+         activity-alias, and the launcher finds the installed ones by it. -->
+    <intent>
+        <action android:name="rokct.intent.action.DRIVER" />
+    </intent>
+    <intent>
+        <action android:name="rokct.intent.action.MANAGER" />
+    </intent>
+    <!-- The verse-of-the-day widget of the YouVersion Bible app, hosted on
+         the launcher home (launch_sdk 1.28.0). Android 11+ hides the app's
+         widget providers from the launcher without this entry. -->
+    <package android:name="com.sirma.mobile.bible.android" />
 </queries>
 
 <!-- Add these categories to your MainActivity intent-filter if you want the app to be a home screen replacement -->
 <category android:name="android.intent.category.HOME"/>
 <category android:name="android.intent.category.DEFAULT"/>
+
+<!--
+    Add this one line to configureFlutterEngine in your MainActivity, beside
+    the bridges base_sdk's template already registers there, so the launcher
+    can ask to BECOME the default home app once the two categories above have
+    made it eligible to be one:
+
+        DefaultHomeBridge.register(messenger, this)
+
+    `this` and not applicationContext: the bridge starts system UI for a result
+    the user gives. DefaultHomeBridge.kt installs itself next to
+    MainActivity (android/app/src/main/kotlin/.../DefaultHomeBridge.kt), so no
+    import is needed - it is already in the same package.
+
+    Without that line the ask is a no-op rather than a failure: launch_sdk's
+    DefaultHomeService answers "cannot tell" on a missing channel and
+    DefaultHomePrompt then asks nothing at all.
+-->

@@ -1,0 +1,153 @@
+{
+  "_comment": "Native files Minilauncher keeps its own version of. Every compose compares the rest with the SDKs and stops on an old copy. How it works: The-Rokct-Protocol core/utils/flutter/composer/README.md.",
+  "files": {
+    "android/.gitignore": {
+      "template": "b24b3531091953441c728b5962e88b9d24e9b733eaabda7943e0a5b52fcd648f",
+      "why": "Also keeps the signing key out of the repo."
+    },
+    "android/app/proguard-rules.pro": {
+      "template": "4cc3fed0fe7ff20cea021683fb400d6ef6f04e5feaa389f45ead9736c2e7085b",
+      "why": "The rules of the bridges it uses, and its own for Huawei. Agent queue item 715 brings them in line with what Google Play asks from February 2027."
+    },
+    "android/app/src/main/AndroidManifest.xml": {
+      "template": "2b4780c1bfa6ddace629a2fc98cec94ca78be429ba8ca4fc7af56899ee2fd56c",
+      "why": "Holds the lines each composed SDK adds (permissions, activities, receivers) and the app's own entries. Also its home-screen and phone entries."
+    },
+    "android/app/src/main/kotlin/com/app/demo/MainActivity.kt": {
+      "template": "195cdb56b321937af34325631b43a3e90e0a0ffb513fa3c9ac254b104992f811",
+      "why": "The template and one more name, NotificationBadgeBridge: the dots for unread notifications are this app's own code (agent queue item 716 moves them into launch_sdk)."
+    },
+    "android/app/src/main/res/drawable-v21/notification_icon.png": {
+      "template": "ae68180e3a6d2c969770454e2d4d7a1018952b011a8a36fbdbbc33d496ce318b",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/drawable/notification_icon.png": {
+      "template": "ae68180e3a6d2c969770454e2d4d7a1018952b011a8a36fbdbbc33d496ce318b",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/mipmap-hdpi/ic_launcher.png": {
+      "template": "0f8ba640389248ef1042f6ad5e1d227a9cb2289bd806d15deb84889096ecd7ce",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/mipmap-mdpi/ic_launcher.png": {
+      "template": "12bc7f24da8e062aa53882dfa05f1d47cb89977e1e6f37dbc62354c2efd09550",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": {
+      "template": "e72cd68c4fc86130aa94f3cfa3e5a84afad6ff5a365b25a279ed56059cc3e26a",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
+      "template": "b247895d5083646dfd6a8039e990a59d9cd2ee2476540d0b780e7f0be00f9b72",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": {
+      "template": "ac28999aa0f66c0855654e8a0a462a8dcbf0255e0ece057ff63865007aa4513e",
+      "why": "Minilauncher's own logo."
+    },
+    "android/app/src/main/res/values-night-v31/styles.xml": {
+      "template": "7ce5809c52b67acecc67e0d61f0201d822ea8356f752dfc448e20f30f2946bb8",
+      "why": "The first moment of opening still shows Android's page with the app's icon. The SDK's quieter one changes what people see, so it waits for Ray (agent queue item 714)."
+    },
+    "android/app/src/main/res/values-night/styles.xml": {
+      "template": "b06773e7484b4abded4b8cd067dbfebb39fe85d3e5ff54042d720487acbfb339",
+      "why": "How the start page looks. The SDK's version covers the phone's bars, which people see, so it waits for Ray (agent queue item 714)."
+    },
+    "android/app/src/main/res/values-v31/styles.xml": {
+      "template": "5a93f0299ae45b72ffc58b593047773eb926dbd2b46b164e7426e8e65867d263",
+      "why": "The first moment of opening still shows Android's page with the app's icon. The SDK's quieter one changes what people see, so it waits for Ray (agent queue item 714)."
+    },
+    "android/app/src/main/res/values/strings.xml": {
+      "template": "d4161c550e4a6acefcbda86b5cc8d2701d7cc78dac66b3bca10a5ffd20c37623",
+      "why": "Minilauncher's own app name and the words of its badge switch."
+    },
+    "android/app/src/main/res/values/styles.xml": {
+      "template": "92577b5b03b0092dcf299293386819ae5a63ba605f8dbc2c70954cda9dc12f2e",
+      "why": "How the start page looks. The SDK's version covers the phone's bars, which people see, so it waits for Ray (agent queue item 714)."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@2x.png": {
+      "template": "861c61cc8dd6156a83401372491d1cd93035f131b2684095e60eede5f0708fd7",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@2x~ipad.png": {
+      "template": "861c61cc8dd6156a83401372491d1cd93035f131b2684095e60eede5f0708fd7",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@3x.png": {
+      "template": "528f14a6816ae22634bad4078a11f715b873c921a8f3315e08b1057fd8ee48c3",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20~ipad.png": {
+      "template": "a0c937902a099fc419c543ccedd9b5ba71ba4b1b943f20ed4825023b94db8443",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29.png": {
+      "template": "284157c3b2f39539213ceee4d320ff36d246d45c7b01aa18f803cea77e8c15b9",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@2x.png": {
+      "template": "86564054a389d4cc0ba55fbbbbed9abc90e28fc65d3ec991554313e5fee5620d",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@2x~ipad.png": {
+      "template": "86564054a389d4cc0ba55fbbbbed9abc90e28fc65d3ec991554313e5fee5620d",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29@3x.png": {
+      "template": "49da634e2e0973688d17d9e29336121a8ca70a09c4dd3c34ed77b170eeb41275",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-29~ipad.png": {
+      "template": "284157c3b2f39539213ceee4d320ff36d246d45c7b01aa18f803cea77e8c15b9",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@2x.png": {
+      "template": "1e5bbb9a7eac229785c376f4751c792c3dd7eb65c1c06fc5111a4562a46c8d48",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@2x~ipad.png": {
+      "template": "1e5bbb9a7eac229785c376f4751c792c3dd7eb65c1c06fc5111a4562a46c8d48",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40@3x.png": {
+      "template": "d276989eba0a24e88934f75154705430bb58c011be0eef796587e9ed718b9f4e",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-40~ipad.png": {
+      "template": "861c61cc8dd6156a83401372491d1cd93035f131b2684095e60eede5f0708fd7",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-60@2x~car.png": {
+      "template": "d276989eba0a24e88934f75154705430bb58c011be0eef796587e9ed718b9f4e",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-60@3x~car.png": {
+      "template": "3db58f0d0fa7ab3832bb3803ebd3db05324aba5fb7de6e8dffd4ab9267d52365",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-83.5@2x~ipad.png": {
+      "template": "74275c837cba3a27b8c99e8870da0ea8a33adaff45aae3c8d3ee90b9bcc8edc4",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon@2x.png": {
+      "template": "d276989eba0a24e88934f75154705430bb58c011be0eef796587e9ed718b9f4e",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon@2x~ipad.png": {
+      "template": "ca4a3d0f1cbdf93b5050bec235256dd708af7c82f13d77743888cec1c226c27a",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon@3x.png": {
+      "template": "3db58f0d0fa7ab3832bb3803ebd3db05324aba5fb7de6e8dffd4ab9267d52365",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png": {
+      "template": "16c5f137cca12778e8a550948fe07d97037c0ea08c3c4a58c7c3cc7c45d20197",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    },
+    "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ipad.png": {
+      "template": "34d3396067fc3de0d17e69e380fe2f4848b9534dbe8704d71799eed9fd11c4ca",
+      "why": "Minilauncher's own iPhone project, a first copy from before the SDKs had one. No iPhone app is built from it yet: compare the whole folder before the first one."
+    }
+  }
+}
