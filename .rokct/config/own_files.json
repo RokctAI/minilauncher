@@ -7,7 +7,7 @@
     },
     "android/app/proguard-rules.pro": {
       "template": "4cc3fed0fe7ff20cea021683fb400d6ef6f04e5feaa389f45ead9736c2e7085b",
-      "why": "The rules of the bridges it uses, and its own for Huawei. Agent queue item 715 brings them in line with what Google Play asks from February 2027."
+      "why": "The rules of the bridges it uses, and its own for Huawei. Agent queue item 734 brings them in line with what Google Play asks from February 2027."
     },
     "android/app/src/main/AndroidManifest.xml": {
       "template": "2b4780c1bfa6ddace629a2fc98cec94ca78be429ba8ca4fc7af56899ee2fd56c",
@@ -15,7 +15,7 @@
     },
     "android/app/src/main/kotlin/com/app/demo/MainActivity.kt": {
       "template": "195cdb56b321937af34325631b43a3e90e0a0ffb513fa3c9ac254b104992f811",
-      "why": "The template and one more name, NotificationBadgeBridge: the dots for unread notifications are this app's own code (agent queue item 716 moves them into launch_sdk)."
+      "why": "The template and one more name, NotificationBadgeBridge: the dots for unread notifications are this app's own code (agent queue item 735 moves them into launch_sdk)."
     },
     "android/app/src/main/res/drawable-v21/notification_icon.png": {
       "template": "ae68180e3a6d2c969770454e2d4d7a1018952b011a8a36fbdbbc33d496ce318b",
@@ -47,15 +47,15 @@
     },
     "android/app/src/main/res/values-night-v31/styles.xml": {
       "template": "7ce5809c52b67acecc67e0d61f0201d822ea8356f752dfc448e20f30f2946bb8",
-      "why": "The first moment of opening still shows Android's page with the app's icon. The SDK's quieter one changes what people see, so it waits for Ray (agent queue item 714)."
+      "why": "The first moment of opening still shows Android's page with the app's icon. The SDK's quieter one changes what people see, so it waits for Ray (agent queue item 733)."
     },
     "android/app/src/main/res/values-night/styles.xml": {
       "template": "b06773e7484b4abded4b8cd067dbfebb39fe85d3e5ff54042d720487acbfb339",
-      "why": "How the start page looks. The SDK's version covers the phone's bars, which people see, so it waits for Ray (agent queue item 714)."
+      "why": "How the start page looks. The SDK's version covers the phone's bars, which people see, so it waits for Ray (agent queue item 733)."
     },
     "android/app/src/main/res/values-v31/styles.xml": {
       "template": "5a93f0299ae45b72ffc58b593047773eb926dbd2b46b164e7426e8e65867d263",
-      "why": "The first moment of opening still shows Android's page with the app's icon. The SDK's quieter one changes what people see, so it waits for Ray (agent queue item 714)."
+      "why": "The first moment of opening still shows Android's page with the app's icon. The SDK's quieter one changes what people see, so it waits for Ray (agent queue item 733)."
     },
     "android/app/src/main/res/values/strings.xml": {
       "template": "d4161c550e4a6acefcbda86b5cc8d2701d7cc78dac66b3bca10a5ffd20c37623",
@@ -63,7 +63,7 @@
     },
     "android/app/src/main/res/values/styles.xml": {
       "template": "92577b5b03b0092dcf299293386819ae5a63ba605f8dbc2c70954cda9dc12f2e",
-      "why": "How the start page looks. The SDK's version covers the phone's bars, which people see, so it waits for Ray (agent queue item 714)."
+      "why": "How the start page looks. The SDK's version covers the phone's bars, which people see, so it waits for Ray (agent queue item 733)."
     },
     "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-20@2x.png": {
       "template": "861c61cc8dd6156a83401372491d1cd93035f131b2684095e60eede5f0708fd7",
