@@ -6,7 +6,7 @@
       "why": "Also keeps the signing key out of the repo."
     },
     "android/app/proguard-rules.pro": {
-      "template": "4cc3fed0fe7ff20cea021683fb400d6ef6f04e5feaa389f45ead9736c2e7085b",
+      "template": "f1d00501b9c3dd4e54cd88dbb2b90f32f90f60b313d9a2b3596b9582ddc5351e",
       "why": "The rules of the bridges it uses, and its own for Huawei. Agent queue item 734 brings them in line with what Google Play asks from February 2027."
     },
     "android/app/src/main/AndroidManifest.xml": {

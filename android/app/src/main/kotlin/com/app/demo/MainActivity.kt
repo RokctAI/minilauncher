@@ -146,7 +146,7 @@ class MainActivity: FlutterFragmentActivity() {
          *   (the `rokct.comms_sdk/one_press` channel). Only an app that
          *   switches one press on asks it anything (Ray 2026-12-22).
          */
-        private val OPTIONAL_BRIDGES = listOf("DefaultHomeBridge", "AppChangesBridge", "SticksCallBridge", "SticksNotifyBridge", "LauncherPhoneBridge", "SticksLauncherBridge", "LauncherStickBridge", "NotifyLook", "OnePressBridge")
+        private val OPTIONAL_BRIDGES = listOf("DefaultHomeBridge", "AppChangesBridge", "SticksCallBridge", "SticksNotifyBridge", "LauncherPhoneBridge", "SticksLauncherBridge", "LauncherStickBridge", "NotifyLook", "OnePressBridge", "TelephonyDialerBridge")
 
         /**
          * Bridges registered with `register(FlutterEngine, Activity)`.
