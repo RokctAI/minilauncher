@@ -10,7 +10,7 @@
       "why": "The rules of the bridges it uses, and its own for Huawei. Agent queue item 734 brings them in line with what Google Play asks from February 2027."
     },
     "android/app/src/main/AndroidManifest.xml": {
-      "template": "19629db93cd5ae5ee63b254945675c1c6f141c3690dfcc38013330f8181bd486",
+      "template": "80d735684aebee5a6a2118d233aea3514682ea1628b1a1c1936986598680cb1b",
       "why": "Holds the lines each composed SDK adds (permissions, activities, receivers) and the app's own entries. Also its home-screen and phone entries."
     },
     "android/app/src/main/res/drawable-v21/notification_icon.png": {

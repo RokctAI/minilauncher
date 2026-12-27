@@ -84,6 +84,19 @@
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
         tools:replace="android:allowBackup,android:dataExtractionRules,android:fullBackupContent">
+        <!-- Facebook's part doesn't start with the app (agent queue item 1164): it would tell Facebook that the app was
+             opened, and on what kind of phone. No app offers signing in with Facebook today. When one does (auth_sdk's
+             appleAndFacebookSignInVerified), take out the provider below and keep the two values. -->
+        <meta-data
+            android:name="com.facebook.sdk.AutoLogAppEventsEnabled"
+            android:value="false"/>
+        <meta-data
+            android:name="com.facebook.sdk.AdvertiserIDCollectionEnabled"
+            android:value="false"/>
+        <provider
+            android:name="com.facebook.internal.FacebookInitProvider"
+            android:authorities="${applicationId}.FacebookInitProvider"
+            tools:node="remove"/>
         <!-- Home-activity shell flags. A HOME activity is relaunched by the
              system in states a normal activity never sees: cold start with no
              saved instance state after the process is killed for memory, and
