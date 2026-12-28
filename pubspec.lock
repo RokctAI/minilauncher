@@ -159,7 +159,7 @@ packages:
       path: ".rokct/cache/auth"
       relative: true
     source: path
-    version: "1.33.0"
+    version: "1.38.0"
   auto_route:
     dependency: "direct overridden"
     description:
@@ -182,7 +182,7 @@ packages:
       path: ".rokct/cache/base"
       relative: true
     source: path
-    version: "1.135.3"
+    version: "1.147.0"
   battery_plus:
     dependency: transitive
     description:
@@ -365,7 +365,7 @@ packages:
       path: ".rokct/cache/comms"
       relative: true
     source: path
-    version: "1.28.0"
+    version: "1.36.0"
   connectivity_plus:
     dependency: transitive
     description:
@@ -1391,7 +1391,7 @@ packages:
       path: ".rokct/cache/launch"
       relative: true
     source: path
-    version: "1.41.4"
+    version: "1.42.2"
   leak_tracker:
     dependency: transitive
     description:
@@ -2241,7 +2241,7 @@ packages:
       path: ".rokct/cache/users"
       relative: true
     source: path
-    version: "1.5.4"
+    version: "1.5.5"
   uuid:
     dependency: transitive
     description:
